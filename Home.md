@@ -24,7 +24,8 @@ For example,
     x[ , 1 ]                 # Additional space before , and after the 1 
     mean( x, na.rm = TRUE )  # Additional space before x and after the TRUE 
     
-    Thoughts?
+    #### Thoughts? ####
+
     Kyle - I like the extra space as it is easy to miss the , when you have [, 1]
     
     # Bad because additional spaces around debug and x
@@ -50,11 +51,9 @@ For example,
     mean (x, na.rm = TRUE )   # Bad because you can’t have a space after function name
     Thoughts?
     Kyle - agree I don't like a space after a function name or before a () when it is used as a 
-    function call or logic control like if.  A space in front of () in an equation is good, eg x + 2* ( y^2 + 24 + z )
-
-
-
-    I have always included extra spaces  and think the following is easier to read.  So I have always recommended and done
+    function call or logic control like if.  A space in front of () in an equation is 
+    good, eg x + 2* ( y^2 + 24 + z ) I have always included extra spaces  and think the following 
+    is easier to read.  So I have always recommended and done
 
     x[ , 1]     # Good – including extra spaces is easier
 
@@ -70,10 +69,10 @@ For example,
 **Question 2:** 
 Where do we place the {? 
 
-Which is better or do you prefer:
+Which option do you prefer:
 
-    Option 1 - The { and } are the only things on the line, except a comment if needed, and the line up vertically with
-               first letter of the previous line.
+    Option 1 - The { and } are the only things on the line, except a comment if needed, and the 
+               line up vertically with first letter of the previous line.
     if( debug )
     {
         show( x )
@@ -84,7 +83,9 @@ Which is better or do you prefer:
         show( x )
     }
     
-    Option 2 - The { is the last character on the line and the closing } lines up with the first charter on the line
+    Option 2 - The { is the last character on the line and the closing } lines up with the first 
+    charter on the line.
+
     if( debug ){
         show( x )
     }
@@ -95,6 +96,6 @@ Which is better or do you prefer:
 
 
     #### Thoughts? ####
-    Kyle - I like option 1, because then you are looking in the same column for the opening/closing, the opening 
-           { on the line by itself also makes it less cramped.  When it is option 2 you have to look for the opening { 
-           and it seems more cramped.
+    Kyle - I like option 1, because then you are looking in the same column for the opening/closing, 
+           the opening { on the line by itself also makes it less cramped.  When it is option 2 you 
+           have to look for the opening { and it seems more cramped.
