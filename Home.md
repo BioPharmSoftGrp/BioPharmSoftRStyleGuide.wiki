@@ -95,4 +95,6 @@ Which is better or do you prefer:
 
 
     #### Thoughts? ####
-    Kyle - I like option 1, because then you are looking in the same column for the opening/closing, the opening { on the line by itself also makes it less cramped.  When it is option 2 you have to look for the opening { and it seems more cramped.
+    Kyle - I like option 1, because then you are looking in the same column for the opening/closing, the opening 
+           { on the line by itself also makes it less cramped.  When it is option 2 you have to look for the opening { 
+           and it seems more cramped.
