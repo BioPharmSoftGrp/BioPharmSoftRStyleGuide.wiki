@@ -1,6 +1,10 @@
-Welcome to the BioPharmSoftRStyleGuide wiki!
+**Welcome to the BioPharmSoft R Style Guide Wiki!**
 
-A couple question I have and if you have a preference let me know.  Saying “Either is fine” is also acceptable and we could include it that way.  Main reason for asking now is some of these impact more of the guide. 
+This project is the beginning of the development of style guide for R from the Biopharamaceutical Software Working Group (http://biopharmnet.com/biopharmsoft/).  
+
+This file will be used to collect question (at least for now) and answers and gather input.  If someone has a better way to accomplish this, please make a suggestion. 
+
+A couple questions regarding style have come up.  Please respond in the following format Your Name - Response, for example, Kyle - I prefer option 1.  Please note that saying “Either is fine” is also acceptable and we could include it that way.  Main reason for asking now is some of these impact more of the guide. 
  
 **Question 1:**
 Spacing – Tidyverse recommends that you don’t put a leading or trailing space in function calls, vector or matrix subscripts. 
@@ -28,15 +32,15 @@ For example,
       show( x )
     }
     Thoughts?
-    Kyle - I prefer this approach because that the recomendation is always that there is not 
-    a space before a (  but the added spaces make it easire to read. 
+    Kyle - I prefer this approach because that the recommendation is always that there is not 
+    a space before a (  but the added spaces make it easier to read. 
     
     # Bad because there is no space between if and the ()
     if(debug){
        show(x)
     }
 
-    Thougths?
+    Thoughts?
     Kyle - Agree I don't like this approach.  
     
     
@@ -59,3 +63,28 @@ I have always included extra spaces  and think the following is easier to read. 
     
     mean( x, na.rm = TRUE )  # Good, the extra spaces make it more readable.  
 
+
+**Question 2:** 
+Where do we place the {
+
+Which is better or do you prefer:
+
+    Option 1 
+    if( debug )
+    {
+        show( x )
+    }
+    
+    for( i in c( 1, 2, 3 ) )
+    {
+        show( x )
+    }
+    
+    Option 2
+    if( debug ){
+        show( x )
+    }
+    
+    for( i in c( 1, 2, 3 ) ){
+        show( x )
+    }
