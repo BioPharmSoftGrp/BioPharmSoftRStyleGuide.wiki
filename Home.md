@@ -31,7 +31,9 @@ For example,
     if( debug ) {
       show( x )
     }
-    Thoughts?
+
+    #### Thoughts? ####
+
     Kyle - I prefer this approach because that the recommendation is always that there is not 
     a space before a (  but the added spaces make it easier to read. 
     
@@ -40,7 +42,8 @@ For example,
        show(x)
     }
 
-    Thoughts?
+    #### Thoughts? ####
+
     Kyle - Agree I don't like this approach.  
     
     
