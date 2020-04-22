@@ -54,7 +54,7 @@ For example,
 
 
 
-I have always included extra spaces  and think the following is easier to read.  So I have always recommended and done
+    I have always included extra spaces  and think the following is easier to read.  So I have always recommended and done
 
     x[ , 1]     # Good – including extra spaces is easier
 
@@ -68,11 +68,12 @@ I have always included extra spaces  and think the following is easier to read. 
 
 
 **Question 2:** 
-Where do we place the {
+Where do we place the {? 
 
 Which is better or do you prefer:
 
-    Option 1 
+    Option 1 - The { and } are the only things on the line, except a comment if needed, and the line up vertically with
+               first letter of the previous line.
     if( debug )
     {
         show( x )
@@ -83,7 +84,7 @@ Which is better or do you prefer:
         show( x )
     }
     
-    Option 2
+    Option 2 - The { is the last character on the line and the closing } lines up with the first charter on the line
     if( debug ){
         show( x )
     }
@@ -91,3 +92,7 @@ Which is better or do you prefer:
     for( i in c( 1, 2, 3 ) ){
         show( x )
     }
+
+
+    #### Thoughts? ####
+    Kyle - I like option 1, because then you are looking in the same column for the opening/closing, the opening { on the line by itself also makes it less cramped.  When it is option 2 you have to look for the opening { and it seems more cramped.
